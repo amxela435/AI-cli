@@ -1,0 +1,6 @@
+{
+    "base_url": "http://localhost:8088/v1",
+    "model_name": "qwen2.5-coder-7b",
+    "max_history": 10,
+    "system_prompt": "You are a helpful coding assistant. Use Markdown."
+}

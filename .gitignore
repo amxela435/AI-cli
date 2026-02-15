@@ -1,0 +1,55 @@
+# Do not include sensitive or local-only files
+myREADME.md
+.env
+.venv/
+.gitignore/
+1/
+
+# Python cache & build artifacts
+__pycache__/
+app/__pycache__/
+router/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Logs
+*.log
+log_*.md
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+*.pid
+*.sock
+
+# Models (large files, binaries)
+models/
+outputs/
+
+# Gradio temporary files
+gradio_app/__pycache__/
+
+piper/
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
